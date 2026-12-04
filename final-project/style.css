@@ -1,0 +1,80 @@
+
+/* Header */
+.site-header {
+    background-color: #001330;
+    color: white;
+    font-family: 'Bitcount Grid Double', sans-serif;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: #aaa;
+}
+
+
+/* Headline */
+
+.article-header {
+    text-align: center;
+    margin-top: 90px;
+    margin-bottom: 55px;
+}
+
+.headline {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 76px);
+    line-height: 1.05;
+    font-weight: bold;
+    margin-bottom: 28px;
+    color: #171717;
+}
+
+.subhead {
+    font-size: clamp(18px, 2vw, 25px);
+    line-height: 1.5;
+    max-width: 950px;
+    margin: 0 auto 35px;
+}
+
+.article-meta {
+    padding-top: 20px;
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+
+/* Body */
+.article-body {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #333;
+    max-width: 850px;
+}
+
+.article-body p {
+    margin-bottom: 25px;
+}
+
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+
+    .article-header {
+        margin-top: 45px;
+        margin-bottom: 40px;
+        padding: 0 15px;
+    }
+
+    .article-body {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+}
